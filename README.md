@@ -11,5 +11,8 @@
 `Swift` `UIKit` `SwiftUI` `SwiftData` `Xcode` `Git`
 
 ## Contact
-📫 grigorev_vladimir05@mail.ru
+📫 vladimirgri0405@gmail.com
+
 Telegram: @vovaggri
+
+Resume: [PDF](./Резюме_Григорьев.pdf)
